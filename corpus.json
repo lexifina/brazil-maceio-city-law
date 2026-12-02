@@ -1,0 +1,21 @@
+{
+ "corpus": "br/alagoas/maceio/acts",
+ "path": "brazil/alagoas/maceio/acts",
+ "acts": 425,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Maceió",
+ "name": "Maceió",
+ "code": "BR-AL-MACEIO",
+ "language": "pt",
+ "coverage": "425 acts, 425 dated versions from 2018-10-25 to 2026-10-26; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-10-25",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Câmara Municipal de Maceió.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
